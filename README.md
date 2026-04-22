@@ -170,13 +170,6 @@ Var[G_t - b(s)] = Var[G_t] + Var[b(s)] - 2×Cov[G_t, b(s)]
 
 ---
 
-## 下一步
-
-1. **Actor-Critic** - 用单步 TD error 替代整条轨迹
-2. **A2C/A3C** - 并行采样，提高效率
-3. **PPO** - 带 Clip 的稳定训练
-
----
 
 ## 参考资料
 
